@@ -1,4 +1,4 @@
-# ggrpo (In Progress)
+# ggrpo
 
 A high-performance, from-scratch implementation of **Group Relative Policy Optimization (GRPO)** in PyTorch, featuring custom fused Triton kernels for memory-efficient training. 
 
