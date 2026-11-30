@@ -138,7 +138,7 @@ Peak extra VRAM measured above input `logits` + `input_ids` (`torch.cuda.max_mem
   "portfolio": true,
   "name": "ggrpo",
   "innieName": "MDR Fused Causal Optimizer",
-  "description": "High-performance PyTorch library for Group Relative Policy Optimization (GRPO) featuring custom fused Triton kernels with online Softmax tiling and activation recomputation.",
+  "description": "PyTorch library for Group Relative Policy Optimization (GRPO) with fused Triton kernels (online Softmax tiling + activation recomputation), achieving a 67% peak loss VRAM cut (7.1 → 2.4 GB) and 2.96x speedup over eager PyTorch on an A100.",
   "innieDescription": "Fused token-advantage optimization pipeline running custom Triton memory recomputation kernels.",
   "techStack": ["PyTorch", "Triton", "CUDA", "Python", "Transformers", "Docker"]
 }
